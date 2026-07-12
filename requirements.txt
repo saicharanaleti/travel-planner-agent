@@ -1,0 +1,20 @@
+# IBM Watsonx.ai Travel Planner Agent — Python Dependencies
+# Generated for Python 3.10+
+
+# ─── Flask Web Framework ───────────────────────────────────
+Flask==3.0.3
+flask-cors==4.0.1
+
+# ─── Environment Variables ─────────────────────────────────
+python-dotenv==1.0.1
+
+# ─── IBM Watsonx.ai SDK ────────────────────────────────────
+# 1.3.x accepts pandas>=2.x which ships pre-built wheels on Windows
+ibm-watsonx-ai>=1.3.0
+
+# ─── HTTP Client ───────────────────────────────────────────
+requests==2.32.3
+
+# ─── Optional: Production WSGI Server ─────────────────────
+# Uncomment for production deployment:
+# gunicorn==22.0.0
